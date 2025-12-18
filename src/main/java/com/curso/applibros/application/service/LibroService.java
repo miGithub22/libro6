@@ -2,13 +2,15 @@ package com.curso.applibros.application.service;
 
 import java.util.List;
 
-import org.springframework.stereotype.Service;
-
 import com.curso.applibros.application.port.in.LibroInputPort;
 import com.curso.applibros.application.port.out.LibroRepositoryPort;
 import com.curso.applibros.domain.model.Libro;
 
-@Service
+//HE quitado @Service para no usar anotaciones en la capa de aplicación
+
+// Tenemos que crear un fichero de configuración (en infrastructure.configuration) en el que registramos los servicios
+// como beans de Spring para inyección de dependencias
+
 public class LibroService implements LibroInputPort {
 	private final LibroRepositoryPort repository;	
 	

@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.curso.applibros</groupId>
-	<artifactId>CRUD-libros-HexagonalJPA-Memoria</artifactId>
+	<artifactId>CRUD-libros-HexagonalJPA-Memoria2</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>CRUD-libros-HexagonalJPA</name>
-	<description>Ejemplo crud  usan base de datos H2 y memoria con arq. hexagonal</description>
+	<description>Ejemplo crud  usan base de datos H2 y memoria con arq. hexagonal sin @Service en la capa de aplicación</description>
 	<url/>
 	<licenses>
 		<license/>
